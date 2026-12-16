@@ -1,17 +1,28 @@
 # Contributing to Insert Fork
 
-Thanks for being here. You can help choose a game and build it with us, work on one that's already under way, or bring your own. Code, 3D models, art, sound, levels, translations, playtesting and good bug reports all count.
+Thanks for being here. You can join an open game, lead one, propose another or bring your own. Code, 3D models, art, sound, levels, translations, playtesting and good bug reports all count.
 
-## Choose a game with us
+## Join an open game
 
-Any genre, any size and any engine, as long as the game's own code is open source.
+Several games are open at the same time, so you don't have to wait for your turn. The list is on [our front page](https://github.com/Insert-Fork).
 
-- **Vote** with a 👍 on the [proposals](https://github.com/Insert-Fork/.github/issues?q=is%3Aissue+label%3Aproposal+sort%3Areactions-%2B1-desc) you'd like to play. If you'd also work on one, say so in a comment and tell us what you'd do.
-- **Propose** [another game](https://github.com/Insert-Fork/.github/issues/new?template=propose-a-game.yml) if yours isn't there.
+Each game has an issue with its first version and its first tasks. Comment on it to say which task you'll take. Once there's something running, the game gets its own repo and the tasks move there.
 
-We start with the proposal that has the most votes and enough people ready to work on it. Votes alone aren't enough: a game with a hundred fans and nobody to build it has to wait.
+Our own games are built in [Godot](https://godotengine.org), so they can share parts. If you make something another game could use, such as a camera, car handling or a menu, keep it in its own folder with a short note on how to use it.
 
-A small group then makes the first playable version. For a racing sim, that's one car and one track with handling that feels right. Once it runs, we open a list of tasks for everyone.
+## Lead a game
+
+Every game needs someone who decides what goes in. You don't need to be the best programmer. You need to play it often, review what people send and say no sometimes.
+
+To lead one, comment on its issue with what you'd build first and how much time you have.
+
+## Propose a game
+
+[Tell us about it](https://github.com/Insert-Fork/.github/issues/new?template=propose-a-game.yml). It opens as soon as someone commits to leading it. Think of the smallest version you could play: for a racing game, that's one car and one track with handling that feels right.
+
+## Vote on what's next
+
+We don't vote on which game gets made. We vote inside each game, on things like the next track, the next district or which feature comes first. Add a 👍 to the issues you want most. The lead has the final say and explains it.
 
 ## Bring your own game
 
@@ -60,7 +71,7 @@ Being inspired by a game you love is fine. Copying it isn't.
 
 ## Who decides
 
-Each repo has at least one maintainer who reviews and merges. Maintainers listen to votes and playtests, but they have the final say on their game.
+Each repo has at least one maintainer who reviews and merges. The person who leads a game is its first maintainer. Maintainers listen to votes and playtests, but they have the final say on their game.
 
 If you contribute regularly and review other people's work well, you can be invited to become a maintainer.
 

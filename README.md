@@ -12,4 +12,4 @@ Shared files for every Insert Fork repository.
 
 GitHub uses the contributing guide, code of conduct, security policy and templates in any repository that doesn't have its own.
 
-Game proposals live in this repository's [issues](https://github.com/Insert-Fork/.github/issues).
+Open games and proposals live in this repository's [issues](https://github.com/Insert-Fork/.github/issues).
