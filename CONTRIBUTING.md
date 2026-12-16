@@ -6,15 +6,36 @@ Thanks for being here. You can join an open game, lead one, propose another or b
 
 Several games are open at the same time, so you don't have to wait for your turn. The list is on [our front page](https://github.com/Insert-Fork).
 
-Each game has an issue with its first version and its first tasks. Comment on it to say which task you'll take. Once there's something running, the game gets its own repo and the tasks move there.
+Each game has its own repo, with its tasks in two milestones:
 
-Our own games are built in [Godot](https://godotengine.org), so they can share parts. If you make something another game could use, such as a camera, car handling or a menu, keep it in its own folder with a short note on how to use it.
+- **Core** is what the first version needs. We build all of it, with no vote.
+- **Community** is what comes next. The ideas with the most 👍 go first.
+
+Comment on a task before you start, so nobody else does the same work.
+
+## What our games share
+
+| What | What we use |
+| --- | --- |
+| Engine | [Godot 4.7.2](https://godotengine.org/download/archive/4.7.2-stable/), the same version in every game |
+| Code | GDScript |
+| Physics | Jolt |
+| 3D models | Blender, exported as `.glb` |
+| Tests | GdUnit4, run on every pull request |
+
+If you make something another game could use, such as a camera, car handling or a menu, it goes in [shared](https://github.com/Insert-Fork/shared). We change engine version in every game at once, never in just one.
+
+A game you bring can use any engine.
+
+## Point your agent at a game
+
+Each game has an `AGENTS.md` with instructions for coding agents, and text to paste into yours in its README. Your agent runs on your computer with your permissions, so read `AGENTS.md` first. Only maintainers can approve changes to that file or to the automatic checks.
 
 ## Lead a game
 
 Every game needs someone who decides what goes in. You don't need to be the best programmer. You need to play it often, review what people send and say no sometimes.
 
-To lead one, comment on its issue with what you'd build first and how much time you have.
+To lead one, comment on [its issue](https://github.com/Insert-Fork/.github/issues?q=is%3Aissue+label%3Aopen-game) with what you'd build first and how much time you have.
 
 ## Propose a game
 
@@ -22,7 +43,7 @@ To lead one, comment on its issue with what you'd build first and how much time 
 
 ## Vote on what's next
 
-We don't vote on which game gets made. We vote inside each game, on things like the next track, the next district or which feature comes first. Add a 👍 to the issues you want most. The lead has the final say and explains it.
+We don't vote on which game gets made. We vote inside each game, on things like the next track, the next district or which feature comes first. Add a 👍 to the issues you want in the game's **Community** milestone. What the first version needs isn't voted on. The lead has the final say and explains it.
 
 ## Bring your own game
 
@@ -40,7 +61,7 @@ You stay in charge of it. We give it a repo here, next to the other games, where
 1. **Find something to do.** Issues labelled `good first issue` are a good place to start. If your idea isn't listed, open an issue first, so you don't spend a weekend on something that won't be merged. Typos and small fixes can skip this.
 2. **Fork the repo** and create a branch.
 3. **Keep it small.** One pull request does one thing. Small changes get reviewed much sooner.
-4. **Play it.** Run the game and try your change the way a player would. Run the tests if the repo has them.
+4. **Play it.** Run the game and try your change the way a player would. Run the checks too. In our games, that's `bash tools/check.sh`.
 5. **Open a pull request.** Say what changes for the player. Add a screenshot or a short clip if it's something you can see.
 
 Please keep no more than two open pull requests per person in each repo, so reviews don't pile up.
