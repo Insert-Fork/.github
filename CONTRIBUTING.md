@@ -18,6 +18,9 @@ Comment on a task before you start, so nobody else does the same work.
 | What | What we use |
 | --- | --- |
 | Engine | [Godot 4.7.2](https://godotengine.org/download/archive/4.7.2-stable/), the same version in every game |
+| Plays on | Windows first. Mac and Linux have their own milestones in each game |
+| Graphics | Forward+, Godot's most powerful renderer |
+| Slowest PC | GTX 1650 (4 GB of video memory) and 8 GB of RAM, at 60 frames per second in 1080p |
 | Code | GDScript |
 | Physics | Jolt |
 | 3D models | Blender, exported as `.glb` |

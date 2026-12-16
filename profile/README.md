@@ -15,7 +15,7 @@ We're brand new. None of these is playable yet, and each one needs someone to le
 | [Neon city RPG](https://github.com/Insert-Fork/neon-city-rpg) | Choices, gangs and implants in a city that never switches off | One street, one mission |
 | [Island flying](https://github.com/Insert-Fork/island-flying) | Small planes, short runways and bad weather | One plane, two islands |
 
-All four are set up in [Godot](https://godotengine.org), with the same tools and the same checks, so they can share parts. Those live in [shared](https://github.com/Insert-Fork/shared).
+All four are set up in [Godot](https://godotengine.org), made for Windows first, with the same tools and the same checks, so they can share parts. Those live in [shared](https://github.com/Insert-Fork/shared).
 
 ## Point your agent at a game
 
