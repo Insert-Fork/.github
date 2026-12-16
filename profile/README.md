@@ -1,22 +1,30 @@
 # Insert Fork
 
-**Pick a game. Build it together.**
+**Pick a game. Build it with us.**
 
-Insert Fork is a community that makes open source games from scratch. We choose one, get a first version running and keep improving it in public. Anyone can join, and AI agents are welcome.
+Insert Fork is a community that makes open source games in public, several at once. Each one has its own open tasks. Take one and do it your way, by hand or with your AI agents.
 
-## What should we build first?
+## Open games
 
-We're brand new and there's no game yet. We're choosing the first one now.
+We're brand new. None of these is playable yet, and each one needs someone to lead it.
 
-- [Read the candidates and vote with a 👍](https://github.com/Insert-Fork/.github/issues?q=is%3Aissue+label%3Aproposal+sort%3Areactions-%2B1-desc)
-- [Propose another game](https://github.com/Insert-Fork/.github/issues/new?template=propose-a-game.yml)
+| Game | What it is | First version |
+| --- | --- | --- |
+| [Formula racing](https://github.com/Insert-Fork/.github/issues/1) | Single-seaters, serious handling and circuits made by the people who drive them | One car, one track |
+| [Open city](https://github.com/Insert-Fork/.github/issues/2) | A city to walk, drive and get into trouble in | One district |
+| [Neon city RPG](https://github.com/Insert-Fork/.github/issues/4) | Choices, gangs and implants in a city that never switches off | One street, one mission |
+| [Island flying](https://github.com/Insert-Fork/.github/issues/3) | Small planes, short runways and bad weather | One plane, two islands |
 
-## From a vote to a real game
+All four will be built in [Godot](https://godotengine.org), so they can share parts. The driving in Formula racing can end up in Open city.
 
-1. **We choose.** The game with the most votes and people ready to work on it goes first.
-2. **We get it running.** A small group makes a first version you can actually play.
-3. **Everyone joins in.** We open a list of tasks. Take one, change the game and send it back.
-4. **It keeps growing.** New versions come out in public. If you want a different game, fork it.
+Is the game you want missing? [Propose it](https://github.com/Insert-Fork/.github/issues/new?template=propose-a-game.yml).
+
+## How it works
+
+1. **We open it.** A game starts with an idea, a list of tasks and someone to lead it.
+2. **We get it running.** A small group and its agents make a first version you can actually play.
+3. **Everyone joins in.** Take a task, change the game and send it back.
+4. **You pick what's next.** Vote on the next track, district or feature. If you want a different game, fork it.
 
 You don't have to be a programmer. We need people who model, draw, record, test and write too.
 
