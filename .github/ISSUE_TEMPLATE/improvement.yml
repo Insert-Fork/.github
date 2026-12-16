@@ -1,0 +1,16 @@
+name: Suggest a change
+description: Something that would make a game better
+labels: ["improvement"]
+body:
+  - type: textarea
+    id: change
+    attributes:
+      label: What would you change, and why would it be better to play?
+    validations:
+      required: true
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Do you want to work on it?
+      options:
+        - label: Yes, I'd like to make this change

@@ -1,0 +1,43 @@
+name: Bring a game
+description: Host a game you've already started here
+title: "Game: "
+labels: ["bring-a-game"]
+body:
+  - type: input
+    id: sentence
+    attributes:
+      label: The game in one sentence
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the code, a playable build or a video
+    validations:
+      required: true
+  - type: textarea
+    id: state
+    attributes:
+      label: What works today, and what doesn't?
+    validations:
+      required: true
+  - type: textarea
+    id: help
+    attributes:
+      label: What would you like help with?
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: Engine and license
+      placeholder: Godot, MIT
+    validations:
+      required: true
+  - type: textarea
+    id: assets
+    attributes:
+      label: Where do the code, models, art and sound come from?
+      description: Include anything made with AI or downloaded, with its license.
+    validations:
+      required: true

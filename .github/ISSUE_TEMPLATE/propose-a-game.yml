@@ -1,0 +1,47 @@
+name: Propose a game
+description: Start a new game and find people to build it with
+title: "Proposal: "
+labels: ["proposal"]
+body:
+  - type: input
+    id: sentence
+    attributes:
+      label: The game in one sentence
+      placeholder: A racing sim about old rally cars on mountain roads.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why do you want to play it?
+      description: What does it do that the games you can play today don't?
+    validations:
+      required: true
+  - type: textarea
+    id: first-version
+    attributes:
+      label: What's the first playable version?
+      description: The smallest version that would show whether it works.
+      placeholder: One car, one stage, and handling that feels right.
+    validations:
+      required: true
+  - type: input
+    id: engine
+    attributes:
+      label: Engine or tools
+      placeholder: Godot, Unreal, Three.js, not sure yet
+  - type: input
+    id: inspiration
+    attributes:
+      label: Is it inspired by another game?
+      description: That's fine. Tell us what yours does differently.
+  - type: dropdown
+    id: lead
+    attributes:
+      label: Would you lead it?
+      options:
+        - "Yes"
+        - With someone else
+        - "No, but I'd contribute"
+    validations:
+      required: true

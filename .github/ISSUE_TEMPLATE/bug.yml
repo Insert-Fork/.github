@@ -1,0 +1,21 @@
+name: Report a bug
+description: Something is broken
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen again?
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and game version
+      placeholder: Windows 11, RTX 3060, version 0.2
