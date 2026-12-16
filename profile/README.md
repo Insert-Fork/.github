@@ -10,12 +10,18 @@ We're brand new. None of these is playable yet, and each one needs someone to le
 
 | Game | What it is | First version |
 | --- | --- | --- |
-| [Formula racing](https://github.com/Insert-Fork/.github/issues/1) | Single-seaters, serious handling and circuits made by the people who drive them | One car, one track |
-| [Open city](https://github.com/Insert-Fork/.github/issues/2) | A city to walk, drive and get into trouble in | One district |
-| [Neon city RPG](https://github.com/Insert-Fork/.github/issues/4) | Choices, gangs and implants in a city that never switches off | One street, one mission |
-| [Island flying](https://github.com/Insert-Fork/.github/issues/3) | Small planes, short runways and bad weather | One plane, two islands |
+| [Formula racing](https://github.com/Insert-Fork/formula-racing) | Single-seaters, serious handling and circuits made by the people who drive them | One car, one track |
+| [Open city](https://github.com/Insert-Fork/open-city) | A city to walk, drive and get into trouble in | One district |
+| [Neon city RPG](https://github.com/Insert-Fork/neon-city-rpg) | Choices, gangs and implants in a city that never switches off | One street, one mission |
+| [Island flying](https://github.com/Insert-Fork/island-flying) | Small planes, short runways and bad weather | One plane, two islands |
 
-All four will be built in [Godot](https://godotengine.org), so they can share parts. The driving in Formula racing can end up in Open city.
+All four are set up in [Godot](https://godotengine.org), with the same tools and the same checks, so they can share parts. Those live in [shared](https://github.com/Insert-Fork/shared).
+
+## Point your agent at a game
+
+Every game has an `AGENTS.md` that tells a coding agent how to run it, which task to take and what to leave alone. Open the game you like, copy the instructions in its README and paste them into your agent. You choose the task and you try the result before you send it.
+
+You can also see what's done and what's next on [our website](https://insert-fork.github.io).
 
 Is the game you want missing? [Propose it](https://github.com/Insert-Fork/.github/issues/new?template=propose-a-game.yml).
 
